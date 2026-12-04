@@ -7,6 +7,10 @@ tasks:
       - rm -rf public
       - mkdir public
       - go run .
+      - cp -r legacy public/fonts
+  serve:
+    cmds:
+      - python3 -m http.server -d public
   default:
     cmds:
       - task: build
