@@ -4,13 +4,16 @@ The source code for [fonts.fireflyzero.com](https://fonts.fireflyzero.com/), a w
 
 ## Building locally
 
-1. `cargo run`
-1. `firefox ./public/index.html`
+1. [Install task](https://taskfile.dev/)
+1. `task build`
+1. `task serve`
 
-## Sources
+## Adding new fonts
 
-* <https://www.cl.cam.ac.uk/~mgk25/ucs-fonts.html#copyright>
-* <https://github.com/fcambus/spleen>
-* <https://github.com/farsil/ibmfonts>
-* <https://github.com/ha1tch/bdf-fonts>
-* <https://github.com/molarmanful/bited>
+All fonts are stored in [bdf](./bdf/) directory in [BDF](https://en.wikipedia.org/wiki/Glyph_Bitmap_Distribution_Format) format. We do not modify any of the font files in any way. If there are bugs in font files, please report them upstream to the original authors and then we can sync the fonts back when the changes are applied.
+
+When a new font family is added, it needs to be added in [families.go](./generator/families.go).
+
+## License
+
+The font website generator is licensed under GPL-3.0. The fonts are provided under various licenses which you can find on the website (along with the author name). You don't need to worry about it, though: we only include fonts that you can freely use in any apps or games, including closed-source and commercial ones. Crediting the original author often is not legally required but it's always a respectful thing to do.
