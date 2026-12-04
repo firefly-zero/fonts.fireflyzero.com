@@ -274,6 +274,9 @@ func makeAssets(enc Encoding, font *bdf.Font) *Assets {
 	if font.Foundry == "Raccoon" || strings.HasPrefix(font.FamilyName, "Galmuri") {
 		charW++
 	}
+	if font.FamilyName == "4thD" || font.FamilyName == "5thElement" {
+		charH++
+	}
 
 	// Make atlas: PNG image with every font character in order.
 	imgW := charW*16 + 2
