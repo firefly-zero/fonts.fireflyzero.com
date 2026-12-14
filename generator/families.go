@@ -70,7 +70,8 @@ var families = map[string]Family{
 	"helvetica": {
 		Name:    "helvetica",
 		Author:  "Adobe",
-		License: "",
+		License: "permissive",
+		URL:     "https://github.com/ha1tch/bdf-fonts/blob/main/fonts/helvR12.bdf",
 	},
 	"ibm-437": {
 		Name:    "ibm-437",
@@ -87,7 +88,8 @@ var families = map[string]Family{
 	"knxt": {
 		Name:    "knxt",
 		Author:  "Konstantin Bytensky",
-		License: "",
+		License: "public domain",
+		URL:     "https://github.com/ha1tch/bdf-fonts",
 	},
 	"leovilok": {
 		Name:    "leovilok",
@@ -97,8 +99,9 @@ var families = map[string]Family{
 	},
 	"mda": {
 		Name:    "mda",
-		Author:  "",
-		License: "",
+		Author:  "IBM",
+		License: "CC BY-SA 4.0",
+		URL:     "https://github.com/farsil/ibmfonts/blob/master/LICENSE",
 	},
 	"monomacs": {
 		Name:    "monomacs",
@@ -109,12 +112,14 @@ var families = map[string]Family{
 	"peep": {
 		Name:    "peep",
 		Author:  "Zevv",
-		License: "",
+		License: "MIT",
+		URL:     "https://github.com/netyaroze/zevv-peep/blob/master/LICENSE",
 	},
 	"scientifica": {
 		Name:    "scientifica",
-		Author:  "romeovs",
-		License: "",
+		Author:  "Akshay Oppiliappan",
+		License: "OFL-1.1",
+		URL:     "https://github.com/oppiliappan/scientifica/blob/master/LICENSE",
 	},
 	"spleen": {
 		Name:    "spleen",
