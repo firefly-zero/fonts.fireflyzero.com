@@ -305,20 +305,14 @@ func makeAssets(enc Encoding, font *bdf.Font) *Assets {
 	return &Assets{
 		Atlas:   img,
 		Pangram: pg.SubImage(image.Rect(0, 0, x, pgH)),
-		Firefly: makeFirefly(enc, chars),
+		Firefly: makeFirefly(enc, chars, charW, charH),
 		CharW:   charW,
 		CharH:   charH,
 	}
 }
 
 // Generate Firefly Zero font.
-func makeFirefly(enc Encoding, chars []bdf.Character) []byte {
-	charW := 0
-	charH := 0
-	for _, ch := range chars {
-		charW = max(charW, ch.Alpha.Rect.Dx())
-		charH = max(charH, ch.Alpha.Rect.Dy())
-	}
+func makeFirefly(enc Encoding, chars []bdf.Character, charW, charH int) []byte {
 	nChars := len(chars)
 	if nChars%8 != 0 {
 		panic("invalid char count")
