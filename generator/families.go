@@ -11,7 +11,8 @@ var families = map[string]Family{
 	"bios": {
 		Name:    "bios",
 		Author:  "IBM",
-		License: "",
+		License: "CC BY-SA 4.0",
+		URL:     "https://github.com/farsil/ibmfonts/blob/master/LICENSE",
 	},
 	"bitocra": {
 		Name:    "bitocra",
@@ -28,7 +29,8 @@ var families = map[string]Family{
 	"cga": {
 		Name:    "cga",
 		Author:  "IBM",
-		License: "",
+		License: "CC BY-SA 4.0",
+		URL:     "https://github.com/farsil/ibmfonts/blob/master/LICENSE",
 	},
 	"clean": {
 		Name:    "clean",
@@ -50,7 +52,8 @@ var families = map[string]Family{
 	"ega": {
 		Name:    "ega",
 		Author:  "IBM",
-		License: "",
+		License: "CC BY-SA 4.0",
+		URL:     "https://github.com/farsil/ibmfonts/blob/master/LICENSE",
 	},
 	"galmuri": {
 		Name:    "galmuri",
@@ -72,7 +75,8 @@ var families = map[string]Family{
 	"ibm-437": {
 		Name:    "ibm-437",
 		Author:  "IBM",
-		License: "",
+		License: "CC BY-SA 4.0",
+		URL:     "https://github.com/farsil/ibmfonts/blob/master/LICENSE",
 	},
 	"kenney": {
 		Name:    "kenney",
@@ -157,7 +161,8 @@ var families = map[string]Family{
 	"vga": {
 		Name:    "vga",
 		Author:  "IBM",
-		License: "",
+		License: "CC BY-SA 4.0",
+		URL:     "https://github.com/farsil/ibmfonts/blob/master/LICENSE",
 	},
 	"zx": {
 		Name:    "zx-spectrum",
