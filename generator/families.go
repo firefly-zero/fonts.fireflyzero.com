@@ -94,7 +94,7 @@ var families = map[string]Family{
 	"leovilok": {
 		Name:    "leovilok",
 		Author:  "lvgx",
-		License: "unlicensed",
+		License: "CC-0",
 		URL:     "https://github.com/leovilok/fonts",
 	},
 	"mda": {
